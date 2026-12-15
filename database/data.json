@@ -1,0 +1,23 @@
+ATALK3
+version 3.0.1
+//
+[msg code=202612131612_10000]
+ [type=normal]
+ [title]Hi[/title]
+ [push]#all[/push]
+ [releaser]user1[/releaser]
+ [content]
+  hello
+  this is my page
+ [/content]
+[/msg]
+[msg code=202612131613_10001]
+ [type=linkin]
+ [title]Hi[/title]
+ [push]#all[/push]
+ [releaser]user2[/releaser]
+ [content]
+  hello
+ [/content]
+ [link]https://example.com[/link]
+[/msg]
